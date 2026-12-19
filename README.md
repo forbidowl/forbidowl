@@ -2,4 +2,4 @@
 
 this readme in remake is currently in progress.
 
-![Static Badge](https://img.shields.io/badge/sql-sagegreen)
+![Static Badge](https://img.shields.io/badge/SQL-libreoffice-green?style=plastic)
