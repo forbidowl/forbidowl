@@ -3,3 +3,13 @@
 this readme in remake is currently in progress.
 
 ![Static Badge](https://img.shields.io/badge/SQL-libreoffice-green?style=plastic)
+
+<div align="center">
+  <img
+    src="assets/windowsxpbanner.png"
+    width="50%"
+    alt="not mine, from pinterest"
+  />
+
+  <p>pootis</p>
+</div>
