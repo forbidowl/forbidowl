@@ -2,7 +2,9 @@
 
 this readme in remake is currently in progress.
 
-![Static Badge](https://img.shields.io/badge/SQL-libreoffice-green?style=plastic)
+![Static Badge](https://img.shields.io/badge/SQL-libreoffice-green?style=plastic) ![Static Badge](https://img.shields.io/badge/no%20genAI%20used!-test?style=plastic&color=fc5ab6)
+
+
 
 <div align="center">
   <img
